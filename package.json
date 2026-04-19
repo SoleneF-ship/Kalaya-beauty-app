@@ -1,0 +1,21 @@
+{
+  "name": "kalaya-beauty-app",
+  "version": "1.0.0",
+  "description": "KALAYA Beauty App - A beauty and skincare product discovery app",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Build step - static HTML app'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "beauty",
+    "skincare",
+    "kalaya"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.6.1"
+  }
+}
